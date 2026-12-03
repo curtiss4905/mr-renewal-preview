@@ -11,3 +11,5 @@ document.querySelectorAll('form.form').forEach(f=>f.addEventListener('submit',e=
 const lines=[['회사명',d.get('co')],['담당자',d.get('name')],['연락처',d.get('tel')],['이메일',d.get('mail')],['관심 분야',svc],['월 광고비',d.get('budget')],['문의 내용',d.get('msg')]].filter(x=>x[1]).map(x=>x[0]+': '+x[1]).join('\n');
 const subj=(f.dataset.subject||'[홈페이지 문의]')+' '+(d.get('co')||'');
 location.href='mailto:contact@mindrepublic.co.kr?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(lines)}));
+if(location.search.includes('shot'))document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));
+if(location.search.includes('shot')){const h=document.querySelector('.hero');if(h)h.style.minHeight='805px'}

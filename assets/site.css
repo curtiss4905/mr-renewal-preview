@@ -478,3 +478,7 @@ section{position:relative}
   .mbar a.go{background:var(--acc);color:#fff;border-left:0}
   .foot{padding-bottom:30px}
 }
+/* 히어로는 JS 없이도 즉시 보이도록 keyframe 등장 */
+.hero .rv,.phero .rv{opacity:1;transform:none;transition:none;animation:up .8s ease both}
+.hero .rv.d1,.phero .rv.d1{animation-delay:.1s}.hero .rv.d2,.phero .rv.d2{animation-delay:.2s}.hero .rv.d3,.phero .rv.d3{animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
